@@ -53,4 +53,4 @@ Copy and paste this iframe code:
 
 ## License
 
-MIT - For the Bitcoin HODLers
+[MIT License](./LICENSE) — see the LICENSE file for full terms.
