@@ -4,6 +4,8 @@
 
 A client-side Bitcoin transaction analyzer that shows if your transaction has crossed the 210,000 block (4 year) threshold.
 
+Learn more at [what is bitcoin](https://www.whatisbitcoin.com).
+
 ## Live Demo
 
 🚀 **Try it now:** https://jon-hodl.github.io/bitcoin-time-machine/
